@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29516691-3405-43DC-BE6B-4094B79AC758}|AP_LAB_10.1\\AP_LAB_10.1.vcxproj|D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\AP_LAB_10.1\\AP_LAB_10.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{29516691-3405-43DC-BE6B-4094B79AC758}|AP_LAB_10.1\\AP_LAB_10.1.vcxproj|solutionrelative:AP_LAB_10.1\\AP_LAB_10.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAQwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T15:45:42.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AP_LAB_10.1.cpp",
+              "DocumentMoniker": "D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\AP_LAB_10.1\\AP_LAB_10.1.cpp",
+              "RelativeDocumentMoniker": "AP_LAB_10.1\\AP_LAB_10.1.cpp",
+              "ToolTip": "D:\\STUDENT\\AP\\Lab_10.1\\Unit Test\\AP_LAB_10.1\\AP_LAB_10.1\\AP_LAB_10.1.cpp",
+              "RelativeToolTip": "AP_LAB_10.1\\AP_LAB_10.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-18T15:45:00.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
